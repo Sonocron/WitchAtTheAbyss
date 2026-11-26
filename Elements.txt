@@ -2,29 +2,28 @@
 Element		1.Type		2.Shape			3.Active							4.Passive (all for 6s)
 
 Fate		All		None			double to all active						double passive
-Sun		Heat		Burst			The god you have most Blessings of +50% to their effect.	+10% Damage/Healing per Blessing 	
-Air		Enegry		Cloud			**If moving over damaging terrain, take no damage**		+50% Movement Speed
-Light		Heat		Beam			If not lost Health this stage, +50% to all damage		+5% Damage/Healing Gold carried			
+Sun		Heat		Burst			The god you have most Blessings of +50% to their effect.		+10% Damage/Healing per Blessing 	
+Air		Enegry		Cloud			**If moving over damaging terrain, take no damage**			+50% Movement Speed
+Light		Heat		Beam			If not lost Health this stage, +50% to all damage			+5% Damage/Healing Gold carried	
+Magic		RANDOM		2 RANDOM Shapes		If thrown, Add a 2 RANDOM Actives					Add 2 RANDOM Passive		
 //Care
-
-Fire		Heat		Aura			If target near, apply 50% of main Damage to target in range	+10% Damage/Healing per s, while active		
-Death		Necrotic	Projectile		If target below 10% Health, Kill				+50% Damage
-Nature		Healing		Transform		If Kill, +50% chance target Drops one ingrediant		+1% Damage/Healing per Ingrediant carried
-Growth		Healing		Aura			If not used, add 10% Duration for each stage until used		+10% Range/s
-Time		Enegry					If 1st Potion in this Stage, regain potion			+50% all Durations	
-Life		Healing		Burst			If Healing, your healing can exead max hit Point for Duration without decaying	+50% Healing
-Space		Cold		Burst			for each Slot that is empty, x2 to all passiv			+50% all Range
-Water		Kinetic		Beam			If rest, all potions regain an additional potion		+50% Starting Potions
-Darkness	Cold		Aura			If effect end & no target nearby, repeat damage			-10% Resistance/s, while active
-Decay		Necrotic	Beam			If effect end, repeat passive					-1% Max Health/s	
-Mist		Necrotic	Cloud			If Kill, Summon enemy as ally at max 50% Health			-10% W Damage/s deald by target, while active
-Lightning	Enegry		Transform		If target deals melee damage 3 times, x2 to all passiv		+50% W Damage 
+Fire		Heat		Aura			If target near, apply 50% of main Damage to target in range		+10% Damage/Healing per s, while active		
+Death		Necrotic	Projectile		If target below 10% Health, Kill					+50% Damage
+Nature		Healing		Transform		If Kill, +50% chance target Drops one ingrediant			+1% Damage/Healing per Ingrediant carried
+Growth		Healing		Aura			If not used, add 10% Duration for each stage until used			+10% Range/s
+Time		Enegry					If 1st Potion in this Stage, regain potion				+50% all Durations	
+Life		Healing		Burst			healing can exead max hit Point for Duration without decaying		+50% Healing
+Space		Cold		Burst			for each Slot that is empty, x2 to all passiv				+50% all Range
+Water		Kinetic		Beam			If rest, all potions regain an additional potion			+50% Starting Potions
+Darkness	Cold		Aura			If effect end & no target nearby, repeat damage				-10% Resistance/s, while active
+Decay		Necrotic	Beam			If effect end, repeat passive						-1% Max Health/s	
+Mist		Necrotic	Cloud			If Kill, Summon enemy as ally at max 50% Health				-10% W Damage/s deald by target, while active
+Lightning	Enegry		Transform		If target deals melee damage 3 times, x2 to all passiv			+50% W Damage 
 Frost		Cold		Projectile		If target takes melee damage 3 times, double Damage/Healing taken	-10% Movement Speed / second
+Earth		Kinetic		Transform		If you would be reduced to 0, be reduced to 1 instead			+50% Max Health
+Metal		Kinetic		Projectile		If you take Damage for the first time during the potions effect		+50% all Resistance
 
-Earth		Kinetic		Transform		If you would be reduced to 0, be reduced to 1 instead		+50% Max Health
 
-Metal		Kinetic		Projectile		If you take Damage for the first time during the potions effect	+50% all Resistance
-Magic		RANDOM		2 RANDOM Shapes		If thrown, Add a 2 RANDOM Actives				Add 2 RANDOM Passive
 
 
 
